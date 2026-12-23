@@ -4,7 +4,7 @@
 
 ## 브리핑
 
-- [2026년 12월](daily/2026/12/)
+- [전체 일자별 브리핑](daily/)
 - 날짜별 Markdown: `daily/YYYY/MM/YYYY-MM-DD.md`
 
 ## 다루는 내용
